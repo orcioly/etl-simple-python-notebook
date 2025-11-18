@@ -1,0 +1,5 @@
+ID_Transacao,Data_Venda,Produto,Quantidade,Preco_Unitario,Valor_Total,Percentual_Comissao,Valor_Comissao
+101,2023-10-01,Notebook A,1,2500.0,2500.0,0.05,125.0
+102,2023-10-01,Mouse B,5,50.0,250.0,0.1,25.0
+104,2023-10-03,Monitor D,1,900.0,900.0,0.04,36.0
+105,2023-10-04,Webcam E,3,80.0,240.0,0.12,28.799999999999997
